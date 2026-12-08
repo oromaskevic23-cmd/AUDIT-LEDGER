@@ -59,3 +59,7 @@ SQLite files are created with owner-only POSIX permissions; existing files with 
 Signed Merkle checkpoints bind organization, ledger identity, size and root; verification checks all of these against trusted context. Inclusion is not a consistency proof, external witness, timestamp or proof against signer equivocation.
 
 [Implementation](src/signed-merkle.mjs) · [Tests](test/signed-merkle.test.mjs) · [Scope and evidence](docs/COMPOSITION_V0_3.md).
+
+## Official IMPERIAL Core links
+
+[Official IMPERIAL Core website](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/) · [Founder on GitHub](https://github.com/oromaskevic23-cmd) · [IMPERIAL Core on Hugging Face](https://huggingface.co/IMPERIAL-Core)
